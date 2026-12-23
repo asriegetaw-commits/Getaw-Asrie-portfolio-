@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getaw Asrie | My Portfolio</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-code"></i>
+        </div>
+
+        <nav>
+            <a href="#about"><i class="fa-regular fa-user"></i> About</a>
+            <a href="#skills"><i class="fa-solid fa-laptop-code"></i> Skills</a>
+            <a href="#projects"><i class="fa-solid fa-briefcase"></i> Projects</a>
+            <a href="#contact"><i class="fa-regular fa-paper-plane"></i> Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+
+            <div class="hero-image-box">
+                <img src="photo.jpg"
+                     alt="Getaw Asrie"
+                     class="hero-img">
+            </div>
+
+            <div class="hero-content">
+                <span class="badge">Welcome to my portfolio</span>
+
+                <h1>
+                    Hello, I'm
+                    <span class="highlight">Getaw Asrie</span>
+                </h1>
+
+                <p>
+                    Information Systems Student &
+                    Aspiring Full-Stack Developer
+                </p>
+
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fa-solid fa-eye"></i>
+                        View Projects
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="fa-solid fa-envelope"></i>
+                        Contact Me
+                    </a>
+
+                    <button type="button" class="btn btn-developer" id="developerInfoBtn" aria-haspopup="dialog" aria-controls="developerInfoModal">
+                        <i class="fa-solid fa-id-card"></i>
+                        About Developer Information
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+
+        <h2>
+            <i class="fa-solid fa-user-gear"></i>
+            About Me
+        </h2>
+
+        <div class="about-card">
+
+            <p>
+                Hello! I am <i>Getaw Asrie</i>, an Information
+                Systems student with a strong passion for software
+                engineering and problem-solving. My academic journey
+                has provided me with a solid foundation in computer
+                science principles, system architecture, and modern
+                programming languages.
+            </p>
+
+            <p>
+                I enjoy building digital tools that automate daily
+                tasks and solve real-world issues. As an aspiring
+                <strong>Full-Stack Developer</strong>, I continuously
+                work on sharpening my skills across both front-end
+                and back-end development to deliver scalable,
+                end-to-end web applications.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-light">
+
+        <h2>
+            <i class="fa-solid fa-microchip"></i>
+            Tech Stack & Skills
+        </h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <i class="fa-brands fa-html5 skill-icon html-color"></i>
+                <h3>HTML5 / CSS3</h3>
+                <p>Web structure & modern styling</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-square-js skill-icon js-color"></i>
+                <h3>JavaScript</h3>
+                <p>Dynamic & interactive functionality</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-java skill-icon java-color"></i>
+                <h3>Java</h3>
+                <p>Object-Oriented programming & logic</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-solid fa-code skill-icon cpp-color"></i>
+                <h3>C++</h3>
+                <p>Algorithm design & computational logic</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2><i class="fa-solid fa-rocket"></i> Featured Projects</h2>
+        <div class="project-grid">
+            <div class="project-card"><div>
+                <div class="project-header"><i class="fa-solid fa-heart-pulse project-icon"></i><h3>Ethio SmartHealth</h3></div>
+                <p>A healthcare management system concept designed to digitize patient information, organize medical workflows, and support communication between healthcare professionals and patients.</p>
+                <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Firebase</span></div>
+            </div><a href="projects/ethio-smarthealth/index.html" class="project-link">Explore Project <i class="fa-solid fa-arrow-right"></i></a></div>
+
+            <div class="project-card"><div>
+                <div class="project-header"><i class="fa-solid fa-calendar-days project-icon"></i><h3>Ethiopian Calendar Pro</h3></div>
+                <p>A mobile-friendly Ethiopian calendar application with calendar viewing, date conversion, events, holidays, profile, settings, and reminder features.</p>
+                <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PWA</span></div>
+            </div><a href="projects/ethiopian-calendar/index.html" class="project-link">Explore Project <i class="fa-solid fa-arrow-right"></i></a></div>
+
+            <div class="project-card"><div>
+                <div class="project-header"><i class="fa-solid fa-bus project-icon"></i><h3>Ethio Transport</h3></div>
+                <p>A public transportation service platform concept covering taxi, bus, bajaj, car rental, delivery, and truck transportation, with a focus on simplifying service discovery and management.</p>
+                <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            </div><a href="projects/ethio-transport/index.html" class="project-link">Explore Project <i class="fa-solid fa-arrow-right"></i></a></div>
+
+            <div class="project-card"><div>
+                <div class="project-header"><i class="fa-solid fa-house-user project-icon"></i><h3>Ethio HomeFinder</h3></div>
+                <p>A real-estate platform concept for finding homes for rent or sale. Planned features include property search, filters, favorites, owner dashboards, messaging, and visit bookings.</p>
+                <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Firebase</span></div>
+            </div><a href="projects/ethio-homefinder/index.html" class="project-link">Explore Project <i class="fa-solid fa-arrow-right"></i></a></div>
+
+            <div class="project-card"><div>
+                <div class="project-header"><i class="fa-solid fa-robot project-icon"></i><h3>Ethio Chat AI</h3></div>
+                <p>A multilingual AI chat application concept with chat history, language selection, profile settings, theme preferences, and AI-assisted conversations.</p>
+                <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Gemini API</span></div>
+            </div><a href="projects/ethio-chat-ai/index.html" class="project-link">Explore Project <i class="fa-solid fa-arrow-right"></i></a></div>
+
+            <div class="project-card"><div>
+                <div class="project-header"><i class="fa-solid fa-building project-icon"></i><h3>Rental Management System</h3></div>
+                <p>A property management platform concept for organizing rental information, supporting landlord-tenant interactions, and keeping rental activities in one place.</p>
+                <div class="project-tags"><span>Web Design</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            </div><span class="project-status"><i class="fa-solid fa-lightbulb"></i> System project</span></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-light">
+
+        <h2>
+            <i class="fa-solid fa-comments"></i>
+            Get In Touch
+        </h2>
+
+        <p>
+            I am always open to discussing new projects,
+            collaboration opportunities, and creative ideas.
+        </p>
+
+        <div class="contact-card">
+
+            <i class="fa-solid fa-envelope-open-text contact-mail-icon"></i>
+
+            <h3>Contact Me</h3>
+
+            <div class="social-links">
+
+                <!-- Telegram -->
+                <a href="https://t.me/+251900858489"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="social-btn telegram-btn">
+
+                    <i class="fa-brands fa-telegram"></i>
+                    Telegram
+
+                </a>
+
+                <!-- WhatsApp -->
+                <a href="https://wa.me/251900858489"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="social-btn whatsapp-btn">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+                    WhatsApp
+
+                </a>
+
+                <!-- Gmail -->
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=asriegetaw@gmail.com&su=Portfolio%20Contact"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="social-btn email-btn">
+
+                    <i class="fa-solid fa-envelope"></i>
+                    Send Email
+
+                </a>
+
+            </div>
+
+            <p>
+                Email:
+                <a href="mailto:asriegetaw@gmail.com">
+                    asriegetaw@gmail.com
+                </a>
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            &copy; 2026 Getaw Asrie.
+            All rights reserved.
+        </p>
+    </footer>
+
+
+    <!-- Developer Information Modal -->
+    <div class="developer-modal" id="developerInfoModal" aria-hidden="true">
+        <div class="developer-modal-backdrop" data-close-developer></div>
+        <section class="developer-modal-card" role="dialog" aria-modal="true"
+                 aria-labelledby="developerModalTitle">
+            <button type="button" class="developer-modal-close" id="closeDeveloperInfo"
+                    aria-label="Close developer information">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="developer-modal-icon"><i class="fa-solid fa-user-graduate"></i></div>
+            <span class="developer-modal-label">DEVELOPER PROFILE</span>
+            <h2 id="developerModalTitle">Developer Information</h2>
+            <p class="developer-modal-subtitle">Personal and academic information</p>
+
+            <div class="developer-details">
+                <div class="developer-detail-row">
+                    <span><i class="fa-solid fa-user"></i> Full Name</span>
+                    <strong>Getaw Asrie</strong>
+                </div>
+                <div class="developer-detail-row">
+                    <span><i class="fa-solid fa-id-badge"></i> Student ID</span>
+                    <strong>00602/17</strong>
+                </div>
+                <div class="developer-detail-row">
+                    <span><i class="fa-solid fa-users"></i> Section</span>
+                    <strong>2</strong>
+                </div>
+                <div class="developer-detail-row">
+                    <span><i class="fa-solid fa-building-columns"></i> Department</span>
+                    <strong>Information Systems</strong>
+                </div>
+            </div>
+            <button type="button" class="developer-done-btn" data-close-developer>
+                <i class="fa-solid fa-check"></i> Done
+            </button>
+        </section>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
